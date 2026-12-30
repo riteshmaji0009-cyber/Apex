@@ -1,0 +1,6 @@
+{
+  "name": "Neon RGB Control",
+  "description": "Futuristic Bluetooth Low Energy controller for RGB neon LED strips with real-time color wheel, effects, music sync, presets, and protocol diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
